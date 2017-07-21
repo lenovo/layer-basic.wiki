@@ -6,24 +6,15 @@ But so far (2017-07-21),we can only make it works on centos7 with python2 and ub
 
 in layer-basic/hooks/
 
-`grep python ./*`
-
-`./config-changed:#!/usr/bin/env python3`
-
-`./hook.template:#!/usr/bin/env python3`
-
-`./install:#!/usr/bin/env python3`
-
-`./leader-elected:#!/usr/bin/env python3`
-
-`./leader-settings-changed:#!/usr/bin/env python3`
-
-`./start:#!/usr/bin/env python3`
-
-`./stop:#!/usr/bin/env python3`
-
-`./update-status:#!/usr/bin/env python3`
-
-`./upgrade-charm:#!/usr/bin/env python3`
+`grep python ./*
+./config-changed:#!/usr/bin/env python3
+./hook.template:#!/usr/bin/env python3
+./install:#!/usr/bin/env python3
+./leader-elected:#!/usr/bin/env python3
+./leader-settings-changed:#!/usr/bin/env python3
+./start:#!/usr/bin/env python3
+./stop:#!/usr/bin/env python3
+./update-status:#!/usr/bin/env python3
+./upgrade-charm:#!/usr/bin/env python3`
 
 
