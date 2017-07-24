@@ -19,8 +19,8 @@ in layer-basic/hooks/
 
 `
 [root@localhost hooks]# grep python ./*
-<br/>./config-changed:#!/usr/bin/env python3
-<br/>./hook.template:#!/usr/bin/env python3
+<br>./config-changed:#!/usr/bin/env python3<br/>
+<br>./hook.template:#!/usr/bin/env python3<br/>
 <br />./install:#!/usr/bin/env python3
 <br />./leader-elected:#!/usr/bin/env python3
 <br />./leader-settings-changed:#!/usr/bin/env python3
