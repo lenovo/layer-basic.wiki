@@ -19,22 +19,13 @@ in layer-basic/hooks/
 
 `
 [root@localhost hooks]# grep python ./*
-
 ./config-changed:#!/usr/bin/env python3
-
 ./hook.template:#!/usr/bin/env python3
-
 ./install:#!/usr/bin/env python3
-
 ./leader-elected:#!/usr/bin/env python3
-
 ./leader-settings-changed:#!/usr/bin/env python3
-
 ./start:#!/usr/bin/env python3
-
 ./stop:#!/usr/bin/env python3
-
 ./update-status:#!/usr/bin/env python3
-
 ./upgrade-charm:#!/usr/bin/env python3
 `
