@@ -23,7 +23,7 @@ here's the command we can use to make it suitable for centos7:
 sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#!/usr/bin/env python@g'
 </pre>
 
-<br />site 2:
+<br /><b>site 2:</b>
 <br />in /usr/lib/python2.7/site-packages/charms/reactive/relations.py
 <pre>
 class RelationBase(object, metaclass=AutoAccessors):
@@ -34,7 +34,7 @@ class RelationBase(object):
     __metaclass__=AutoAccessors
 </pre>
 
-<br />site 3:
+<br /><b>site 3:</b>
 <br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
 <pre>
 elif __platform__ == "centos":
@@ -49,7 +49,7 @@ elif __platform__ == "centos":
     apt_update = fetch.update
 </pre>
 
-<br />site 4:
+<br /><b>site 4:</b>
 <br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
 <pre>
 filter_installed_packages = fetch.filter_installed_packages
