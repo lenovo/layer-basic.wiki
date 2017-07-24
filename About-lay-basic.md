@@ -4,7 +4,7 @@ the lay-basic was designed suitable for both ubuntu and centos
 
 But so far (2017-07-21),we can only make it works on centos7 with python2 and on ubuntu with python3.Therefor, we will still need to change the code on time when we decide to use it on centos7. Here's code we should focus below after we deploy the charm on centos7(site1~4):
 
-<br />site 1:
+<br /><b />site 1:
 <br />in layer-basic/hooks/
 <pre>
 [root@localhost hooks]# grep python ./*
