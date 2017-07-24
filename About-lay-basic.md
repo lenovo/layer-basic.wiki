@@ -18,8 +18,8 @@ in layer-basic/hooks/
 ./upgrade-charm:#!/usr/bin/env python3
 
 `
-[root@localhost hooks]# grep python ./*
-./config-changed:#!/usr/bin/env python3
+    [root@localhost hooks]# grep python ./*
+    ./config-changed:#!/usr/bin/env python3
 ./hook.template:#!/usr/bin/env python3
 ./install:#!/usr/bin/env python3
 ./leader-elected:#!/usr/bin/env python3
