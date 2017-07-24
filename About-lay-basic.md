@@ -28,7 +28,7 @@ sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#
 <pre>
 class RelationBase(object, metaclass=AutoAccessors):
 </pre>
-->[modify into below]
+-->[modify into below]
 <pre>
 class RelationBase(object):
     __metaclass__=AutoAccessors
@@ -41,7 +41,7 @@ elif __platform__ == "centos":
     yum_search = fetch.yum_search
 
 </pre>
-->[modify into below]
+-->[modify into below]
 <pre>
 elif __platform__ == "centos":
     yum_search = fetch.yum_search
@@ -53,6 +53,6 @@ elif __platform__ == "centos":
 <br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
 <pre>
 </pre>
-[modify into below]
+-->[modify into below]
 <pre>
 </pre>
