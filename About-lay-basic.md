@@ -2,7 +2,7 @@ Welcome to the layer-basic wiki!
 
 the lay-basic was designed suitable for both ubuntu and centos
 
-But so far (2017-07-21),we can only make it works on centos7 with python2 and on ubuntu with python3.Therefor, we will still need to change the code on time when we decide to use it on centos7. Here's code we should focus below(site1~4):
+But so far (2017-07-21),we can only make it works on centos7 with python2 and on ubuntu with python3.Therefor, we will still need to change the code on time when we decide to use it on centos7. Here's code we should focus below after we deploy the charm on centos7(site1~4):
 
 <br />site 1:
 <br />in layer-basic/hooks/
@@ -52,7 +52,17 @@ elif __platform__ == "centos":
 <br />site 4:
 <br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
 <pre>
+filter_installed_packages = fetch.filter_installed_packages
+install = fetch.apt_install
+upgrade = fetch.apt_upgrade
+update = _fetch_update = fetch.apt_update
+purge = fetch.purge
 </pre>
 -->[modify into below]
 <pre>
+filter_installed_packages = fetch.filter_installed_packages
+install = fetch.install
+upgrade = fetch.upgrade
+update = _fetch_update = fetch.update
+purge = fetch.purge
 </pre>
