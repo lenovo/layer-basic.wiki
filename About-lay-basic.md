@@ -2,8 +2,9 @@ Welcome to the layer-basic wiki!
 
 the lay-basic was designed suitable for both ubuntu and centos
 
-But so far (2017-07-21),we can only make it works on centos7 with python2 and ubuntu with python3.Therefor, we will still need to change the code when we decide to use it on centos7. Here's code we should focus below:
+But so far (2017-07-21),we can only make it works on centos7 with python2 and on ubuntu with python3.Therefor, we will still need to change the code on time when we decide to use it on centos7. Here's code we should focus below:
 
+site 1:
 in layer-basic/hooks/
 <pre>
 [root@localhost hooks]# grep python ./*
@@ -21,3 +22,6 @@ here's the command we can use to make it suitable for centos7:
 <pre>
 sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#!/usr/bin/env python@g'
 </pre>
+site 2:
+
+
