@@ -6,8 +6,7 @@ But so far (2017-07-21),we can only make it works on centos7 with python2 and ub
 
 in layer-basic/hooks/
 
-`
-[root@localhost hooks]# grep python ./*
+`[root@localhost hooks]# grep python ./*
 ./config-changed:#!/usr/bin/env python3
 ./hook.template:#!/usr/bin/env python3
 ./install:#!/usr/bin/env python3
@@ -16,6 +15,5 @@ in layer-basic/hooks/
 ./start:#!/usr/bin/env python3
 ./stop:#!/usr/bin/env python3
 ./update-status:#!/usr/bin/env python3
-./upgrade-charm:#!/usr/bin/env python3
-`
+./upgrade-charm:#!/usr/bin/env python3`
 
