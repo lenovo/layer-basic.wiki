@@ -17,3 +17,7 @@ in layer-basic/hooks/
 ./update-status:#!/usr/bin/env python3
 ./upgrade-charm:#!/usr/bin/env python3
 </pre>
+here's the command we can use to make it suitable for centos7:
+<pre>
+sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#!/usr/bin/env python@g'
+</pre>
