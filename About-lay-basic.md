@@ -35,13 +35,11 @@ class RelationBase(object):
 </pre>
 
 <br />site 3:
-<br />
+<br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
+<pre>
+</pre>
 
 <br />site 4:
-<br />
-<br />site 5:
-<br />
-<br />site 6:
-<br />
-<br />site 7:
-<br />
+<br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
+<pre>
+</pre>
