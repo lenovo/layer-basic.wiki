@@ -24,9 +24,10 @@ sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#
 </pre>
 site 2:
 in /usr/lib/python2.7/site-packages/charms/reactive/relations.py
-<pref>class RelationBase(object, metaclass=AutoAccessors):
+<pre>
+class RelationBase(object, metaclass=AutoAccessors):
     ->[modify]
 class RelationBase(object):
     __metaclass__=AutoAccessors
-</pref>
+</pre>
 
