@@ -41,7 +41,7 @@ elif __platform__ == "centos":
     yum_search = fetch.yum_search
 
 </pre>
-->
+->[modify into below]
 <pre>
 elif __platform__ == "centos":
     yum_search = fetch.yum_search
@@ -51,5 +51,8 @@ elif __platform__ == "centos":
 
 <br />site 4:
 <br />in /usr/lib/python2.7/site-packages/charmhelpers/fetch/__init__.py
+<pre>
+</pre>
+[modify into below]
 <pre>
 </pre>
