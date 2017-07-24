@@ -4,7 +4,7 @@ the lay-basic was designed suitable for both ubuntu and centos
 
 But so far (2017-07-21),we can only make it works on centos7 with python2 and on ubuntu with python3.Therefor, we will still need to change the code on time when we decide to use it on centos7. Here's code we should focus below:
 
-site 1:
+<br />site 1:
 <br />in layer-basic/hooks/
 <pre>
 [root@localhost hooks]# grep python ./*
@@ -23,7 +23,7 @@ here's the command we can use to make it suitable for centos7:
 sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#!/usr/bin/env python@g'
 </pre>
 
-site 2:
+<br />site 2:
 <br />in /usr/lib/python2.7/site-packages/charms/reactive/relations.py
 <pre>
 class RelationBase(object, metaclass=AutoAccessors):
@@ -33,5 +33,6 @@ class RelationBase(object, metaclass=AutoAccessors):
 class RelationBase(object):
     __metaclass__=AutoAccessors
 </pre>
-site 3:
+
+<br />site 3:
 <br />
