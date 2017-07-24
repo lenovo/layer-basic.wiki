@@ -23,5 +23,10 @@ here's the command we can use to make it suitable for centos7:
 sudo find ./ -type f | grep "\.py$" | xargs sed -i 's@^#!/usr/bin/env python3$@#!/usr/bin/env python@g'
 </pre>
 site 2:
-
+in /usr/lib/python2.7/site-packages/charms/reactive/relations.py
+<pref>class RelationBase(object, metaclass=AutoAccessors):
+    ->[modify]
+class RelationBase(object):
+    __metaclass__=AutoAccessors
+</pref>
 
