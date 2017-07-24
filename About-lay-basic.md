@@ -27,7 +27,7 @@ in /usr/lib/python2.7/site-packages/charms/reactive/relations.py
 <pre>
 class RelationBase(object, metaclass=AutoAccessors):
 </pre>
-    ->[modify]
+->[modify into below]
 <pre>
 class RelationBase(object):
     __metaclass__=AutoAccessors
